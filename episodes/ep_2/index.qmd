@@ -1,0 +1,42 @@
+---
+title: "Episode 2: John Williams"
+date: 2026-06-23
+pub-info:
+    abstract: |
+      In this episode, we give listeners a brief update on our rapidly developing plans for the next round of the HSMA programme (https://hsma.co.uk/hsma7), as well as our new spin-off programme - HSMA Lambda - targeted at senior leaders and decision makers (https://hsma.co.uk/lambda.html).
+
+      We then interview the fantastic John Williams (Stroke Performance Analyst at Maidstone Hospital) about his hugely impactful HSMA project, in which he's used simulation modelling to identify strategies to significantly reduce bed utilisation, improve patient experience and outcomes, and save millions of pounds per year in stroke care at the hospital. He talks about how they're looking to push this model out nationally, and their plans to develop AI-assisted tools to identify the optimal allocation of therapy provision. He also talks extensively about his journey into the world of modelling and data science, and what this has meant for him personally.
+    links:
+      - name: Listen on Spotify
+        url: https://open.spotify.com/episode/2ubaB30iDok3yBKavkUxzg?si=856cc66f0ad94a0b
+        icon: fa-brands fa-spotify
+      - name: Listen on Apple Podcasts
+        url: https://podcasts.apple.com/gb/podcast/2-the-case-of-the-man-who-brought-a/id6783287179?i=1000786066012
+        icon: fa-brands fa-apple
+      - name: Listen on Amazon Music
+        url: https://music.amazon.co.uk/podcasts/9e4dcd5b-036d-4ab1-a44b-12fd5a128507/episodes/865895a2-bb58-454d-ab6e-36f3c63555d6/python-they-wrote-the-hsma-podcast-2-the-case-of-the-man-who-brought-a-crowbar-and-came-away-with-a-scalpel
+        icon: fa-brands fa-amazon
+image: "podcast_2_thumb_john.png"
+title-block-banner: ../../resources/banner.png
+spotify_embed: "https://open.spotify.com/embed/episode/2ubaB30iDok3yBKavkUxzg?utm_source=generator&theme=0&t=0&si=856cc66f0ad94a0b"
+apple_embed: "https://embed.podcasts.apple.com/us/podcast/2-the-case-of-the-man-who-brought-a/id6783287179?i=1000786066012"
+amazon_url: "https://music.amazon.co.uk/podcasts/9e4dcd5b-036d-4ab1-a44b-12fd5a128507/episodes/865895a2-bb58-454d-ab6e-36f3c63555d6/python-they-wrote-the-hsma-podcast-2-the-case-of-the-man-who-brought-a-crowbar-and-came-away-with-a-scalpel"
+
+---
+
+{{< include ../../resources/podcast-player.html >}}
+
+
+In this episode, we give listeners a brief update on our rapidly developing plans for the next round of the HSMA programme (https://hsma.co.uk/hsma7), as well as our new spin-off programme - HSMA Lambda - targeted at senior leaders and decision makers (https://hsma.co.uk/lambda.html).
+
+We then interview the fantastic John Williams (Stroke Performance Analyst at Maidstone Hospital) about his hugely impactful HSMA project, in which he's used simulation modelling to identify strategies to significantly reduce bed utilisation, improve patient experience and outcomes, and save £millions per year in stroke care at the hospital.
+
+He talks about how they're looking to push this model out nationally, and their plans to develop AI-assisted tools to identify the optimal allocation of therapy provision. He also talks extensively about his journey into the world of modelling and data science, and what this has meant for him personally.
+
+As ever, we also put him through his paces assessing his pun and murder solving abilities and pose that most fundamental of questions - can arsenic be mistook for salt on fries?
+
+Follow us on LinkedIn : https://www.linkedin.com/company/hsma-programme
+
+Subscribe to our YouTube channel : https://www.youtube.com/@hsma
+
+This podcast is independent research supported by the National Institute for Health Research Applied Research Collaboration South West. The views expressed in this podcast are those of the author(s) and not necessarily those of the National Institute for Health Research or the Department of Health and Social Care
