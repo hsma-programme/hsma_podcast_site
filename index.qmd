@@ -15,6 +15,10 @@ page-layout: full
 spotify_embed: "https://open.spotify.com/embed/show/033fZhKMh7wfOOvCunS9C2?utm_source=generator&theme=0&t=0&si=45a1dce3cda44d41"
 apple_embed: "https://embed.podcasts.apple.com/us/podcast/1-the-case-of-the-curious-dancer/id6783287179?i=1000773862239"
 amazon_url: "https://music.amazon.co.uk/podcasts/9e4dcd5b-036d-4ab1-a44b-12fd5a128507/python-they-wrote-the-hsma-podcast"
+format:
+  html:
+    filters:
+      - value-box
 ---
 
 <style>
@@ -69,31 +73,30 @@ Join us as we put on our sleuthing hats and interview the people who can help us
 {{< include resources/podcast-player.html >}}
 
 
+class="value-grid-box-2 scroll-fade-in"
+
+::: {.value-box-row columns="2"}
+
+::: {.value-box link="https://podcast.hsma.co.uk/episodes" icon="bi bi-headphones" align="center" icon-position="top" color="bg-red" icon-size="2rem"}
+Click here to listen to our past episodes
+:::
+
+::: {.value-box link="https://hsma.co.uk" icon="fa-solid fa-chalkboard-user" align="center" icon-position="top" color="bg-red" icon-size="2rem"}
+Click here to find out more about the HSMA programme
+:::
+
+::: {.value-box link="https://hsma.co.uk/hsma_content/modules/modules.html" icon="bi bi-camera-reels" align="center" icon-position="top" color="bg-red" icon-size="2rem"}
+Click here to access our HSMA 6 content recordings, slides and sample code
+:::
+
+::: {.value-box link="https://hsma.co.uk/hsma_content/books/books.html" icon="bi bi-book" align="center" icon-position="top" color="bg-red" icon-size="2rem"}
+Click here to view our teach-yourself ebooks on Python, geographic modelling, simulation (and more)
+:::
+
+:::
+
+
 ```{=html}
-<!-- First value grid box with scroll-trigger class -->
-<div class="value-grid-box-2 scroll-fade-in" style="justify-content:center; text-align:center;">
-  <a href="[https://podcast.hsma.co.uk/episodes](https://podcast.hsma.co.uk/episodes)" class="value-box bg-red">
-    <div class="icon" style="font-size: 2rem;"><i class="bi bi-headphones"></i></div>
-    <div class="details">Click here to listen to our past episodes</div>
-  </a>
-  <a href="[https://hsma.co.uk](https://hsma.co.uk)" class="value-box bg-red">
-    <div class="icon" style="font-size: 2rem;"><i class="fa-solid fa-chalkboard-user"></i></div>
-    <div class="details">Click here to find out more about the HSMA programme</div>
-  </a>
-</div>
-
-<!-- Second value grid box with scroll-trigger class -->
-<div class="value-grid-box-2 scroll-fade-in" style="justify-content:center; text-align:center;">
-  <a href="[https://hsma.co.uk/hsma_content/modules/modules.html](https://hsma.co.uk/hsma_content/modules/modules.html)" class="value-box bg-red">
-    <div class="icon" style="font-size: 2rem;"><i class="bi bi-camera-reels"></i></div>
-    <div class="details">Click here to access our HSMA 6 content recordings, slides and sample code</div>
-  </a>
-  <a href="[https://hsma.co.uk/hsma_content/books/books.html](https://hsma.co.uk/hsma_content/books/books.html)" class="value-box bg-red">
-    <div class="icon" style="font-size: 2rem;"><i class="bi bi-book"></i></div>
-    <div class="details">Click here to view our teach-yourself ebooks on Python, geographic modelling, simulation (and more)</div>
-  </a>
-</div>
-
 <script>
 document.addEventListener("DOMContentLoaded", function() {
   // Set up the intersection observer
