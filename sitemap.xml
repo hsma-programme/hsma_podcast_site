@@ -1,27 +1,31 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://podcast.hsma.co.uk/episodes.html</loc>
-    <lastmod>2026-08-27T08:20:19.231Z</lastmod>
-  </url>
-  <url>
     <loc>https://podcast.hsma.co.uk/episodes/ep_2/index.html</loc>
-    <lastmod>2026-08-27T08:20:19.246Z</lastmod>
-  </url>
-  <url>
-    <loc>https://podcast.hsma.co.uk/episodes/chordcast_1/index.html</loc>
-    <lastmod>2026-08-27T08:20:19.243Z</lastmod>
-  </url>
-  <url>
-    <loc>https://podcast.hsma.co.uk/episodes/ep_1/index.html</loc>
-    <lastmod>2026-08-27T08:20:19.244Z</lastmod>
+    <lastmod>2026-12-03T16:22:02.459Z</lastmod>
   </url>
   <url>
     <loc>https://podcast.hsma.co.uk/episodes/chordcast_2/index.html</loc>
-    <lastmod>2026-08-27T08:20:19.244Z</lastmod>
+    <lastmod>2026-12-03T16:22:02.456Z</lastmod>
+  </url>
+  <url>
+    <loc>https://podcast.hsma.co.uk/episodes/chordcast_1/index.html</loc>
+    <lastmod>2026-12-03T16:22:02.455Z</lastmod>
+  </url>
+  <url>
+    <loc>https://podcast.hsma.co.uk/episodes.html</loc>
+    <lastmod>2026-12-03T16:22:02.443Z</lastmod>
   </url>
   <url>
     <loc>https://podcast.hsma.co.uk/index.html</loc>
-    <lastmod>2026-08-27T08:20:19.250Z</lastmod>
+    <lastmod>2026-12-03T16:22:02.468Z</lastmod>
+  </url>
+  <url>
+    <loc>https://podcast.hsma.co.uk/episodes/ep_3/index.html</loc>
+    <lastmod>2026-12-03T16:22:02.463Z</lastmod>
+  </url>
+  <url>
+    <loc>https://podcast.hsma.co.uk/episodes/ep_1/index.html</loc>
+    <lastmod>2026-12-03T16:22:02.456Z</lastmod>
   </url>
 </urlset>
