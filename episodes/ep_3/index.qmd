@@ -1,0 +1,42 @@
+---
+title: "Episode 3: Sammi Rosser"
+date: 2026-12-02
+pub-info:
+    abstract: |
+      In this special episode (our 2026 Christmas Special), we give listeners an update on the launches of the next round of HSMA and HSMA Lambda, due next year.
+
+      We then interview our very own Sammi Rosser about her early computer memories, her career to date, her winding journey into health data science, and the fantastic open source packages she's developed to support those new to modelling and data science in the health service - vidigi and lokigi.
+    links:
+      - name: Listen on Spotify
+        url: https://open.spotify.com/episode/4TOxOrbNmaeiJtg1HdSIUo
+        icon: fa-brands fa-spotify
+      - name: Listen on Apple Podcasts
+        url: https://podcasts.apple.com/gb/podcast/3-the-case-of-the-highway-to-the-data/id6783287179?i=1000805313649
+        icon: fa-brands fa-apple
+      - name: Listen on Amazon Music
+        url: https://music.amazon.co.uk/podcasts/9e4dcd5b-036d-4ab1-a44b-12fd5a128507/episodes/3252352e-12c7-4415-b3aa-c341bc29ea3a/python-they-wrote--the-hsma-podcast-3-the-case-of-the-highway-to-the-data-science-zone-2026-christmas-special
+        icon: fa-brands fa-amazon
+image: "podcast_3_thumb_sammi.jpg"
+title-block-banner: ../../resources/banner.png
+spotify_embed: "https://open.spotify.com/embed/episode/4TOxOrbNmaeiJtg1HdSIUo?utm_source=generator&theme=0&t=0"
+apple_embed: "https://embed.podcasts.apple.com/us/podcast/3-the-case-of-the-highway-to-the-data/id6783287179?i=1000805313649"
+amazon_url: "https://music.amazon.co.uk/podcasts/9e4dcd5b-036d-4ab1-a44b-12fd5a128507/episodes/3252352e-12c7-4415-b3aa-c341bc29ea3a/python-they-wrote--the-hsma-podcast-3-the-case-of-the-highway-to-the-data-science-zone-2026-christmas-special"
+
+---
+
+{{< include ../../resources/podcast-player.html >}}
+
+
+Welcome to the third episode (and 2026 Christmas Special) of Python They Wrote - the official podcast of NIHR ARC South West's Health Service Modelling Associates (HSMA) Programme (https://hsma.co.uk).
+
+In this special episode, we give listeners an update on the launches of the next round of HSMA and HSMA Lambda, due next year.
+
+We then interview our very own Sammi Rosser about her early computer memories, her career to date, her winding journey into health data science, and the fantastic open source packages she's developed to support those new to modelling and data science in the health service - vidigi and lokigi.
+
+We also put Sammi through her pun-based paces in Punder Pressure, and test her festive murder deduction skills in Murder Did She Write? Did the well respected Cabot Cove doctor finally snap and go on a festive frenzy of toy train related murders? You'll have to listen to find out.
+
+Follow us on LinkedIn : https://www.linkedin.com/company/hsma-programme
+
+Subscribe to our YouTube channel : https://www.youtube.com/@hsma
+
+This podcast is independent research supported by the National Institute for Health Research Applied Research Collaboration South West. The views expressed in this podcast are those of the author(s) and not necessarily those of the National Institute for Health Research or the Department of Health and Social Care
